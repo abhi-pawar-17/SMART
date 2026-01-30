@@ -1,0 +1,10 @@
+venv/
+env/
+
+
+# Datasets
+dataset/
+data/
+*.jpg
+*.jpeg
+*.png
